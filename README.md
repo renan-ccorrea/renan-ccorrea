@@ -57,7 +57,7 @@ Sou estudante de Engenharia da Computação apaixonado por tecnologia e resoluç
 Vamos nos conectar!
 
 [![Email](https://img.shields.io/badge/Email-rccorrea@ucs.br-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rccorrea@ucs.br)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Renan_Corrêa-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/renan-ccorrea)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Renan_Corrêa-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/renan-correa-991528378)
 
 ---
 
